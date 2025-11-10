@@ -1,0 +1,51 @@
+patient_id,name,disease,appointment_doctor,appointment_date,appointment_time,total_payments
+4019,Marium Shah,Back Pain,Dr. James Brown,2024-10-20,01:10 PM,4026
+1050,Sara Qureshi,Arthritis,Dr. John Smith,2024-11-08,07:47 PM,6060
+1279,Sana Mir,Migraine,Dr. Robert Wilson,2024-10-25,02:17 PM,2415
+6842,Hina Farooq,Heart Disease,Dr. Patricia Davis,2024-10-30,08:42 PM,3471
+4951,Sana Mir,Skin Infection,Dr. Linda Garcia,2024-11-05,04:16 PM,3600
+4059,Ali Khan,Heart Disease,Dr. Michael Martinez,2024-11-03,05:57 PM,9732
+3102,Sana Mir,Arthritis,Dr. Sarah Johnson,2024-11-04,01:53 PM,2341
+8119,Fahad Javed,Migraine,Dr. Elizabeth Anderson,2024-11-06,09:48 AM,1472
+2883,Imran Butt,Heart Disease,Dr. Michael Martinez,2024-10-27,08:23 AM,4136
+1351,Farah Zaidi,Allergies,Dr. Linda Garcia,2024-10-31,09:13 AM,6451
+6385,Ali Khan,Arthritis,Dr. Linda Garcia,2024-11-08,04:05 PM,1321
+6879,Zainab Aslam,Migraine,Dr. James Brown,2024-10-29,05:58 AM,9495
+8946,Sara Qureshi,Hypertension,Dr. Sarah Johnson,2024-10-25,10:49 PM,1347
+8434,Hassan Ahmed,Diabetes,Dr. Sarah Johnson,2024-10-31,02:39 AM,1042
+4963,Ali Khan,Arthritis,Dr. James Brown,2024-11-14,06:54 AM,5634
+7211,Tariq Iqbal,Skin Infection,Dr. Mary Harris,2024-10-18,03:13 PM,5827
+6186,Kamran Anwar,Hypertension,Dr. James Brown,2024-10-26,12:30 AM,1223
+3956,Fahad Javed,Allergies,Dr. Linda Garcia,2024-10-29,08:59 PM,2999
+6099,Imran Butt,Back Pain,Dr. Elizabeth Anderson,2024-10-25,08:55 AM,3007
+7463,Imran Butt,Diabetes,Dr. Robert Wilson,2024-11-04,10:06 AM,9705
+7367,Kamran Anwar,Asthma,Dr. Michael Martinez,2024-11-02,09:24 AM,9649
+1990,Abdullah Chaudhry,Allergies,Dr. Mary Harris,2024-10-21,10:25 PM,4125
+7641,Ali Khan,Arthritis,Dr. Elizabeth Anderson,2024-10-30,11:58 PM,9120
+1479,Zainab Aslam,Skin Infection,Dr. Michael Martinez,2024-11-05,02:52 PM,8892
+7850,Sara Qureshi,Back Pain,Dr. Linda Garcia,2024-11-01,01:09 PM,2359
+7032,Hassan Ahmed,Back Pain,Dr. Michael Martinez,2024-11-04,04:55 AM,7246
+7278,Farah Zaidi,Asthma,Dr. Patricia Davis,2024-11-08,11:22 AM,6892
+2076,Ayesha Bukhari,Diabetes,Dr. Patricia Davis,2024-10-26,08:07 PM,6455
+2887,Hassan Ahmed,Diabetes,Dr. Charles White,2024-10-25,10:11 PM,6821
+5994,Sara Qureshi,Allergies,Dr. Jennifer Lee,2024-11-07,09:36 PM,3951
+1998,Tariq Iqbal,Arthritis,Dr. Charles White,2024-11-14,04:24 AM,9986
+9224,Zara Rafiq,Hypertension,Dr. David Thompson,2024-10-20,05:19 PM,3766
+6280,Zainab Aslam,Migraine,Dr. Elizabeth Anderson,2024-11-09,11:29 PM,6565
+1853,Marium Shah,Migraine,Dr. James Brown,2024-10-23,01:11 PM,3996
+1758,Waqas Raza,Skin Infection,Dr. James Brown,2024-11-13,02:40 AM,1190
+2780,Fatima Malik,Flu,Dr. Elizabeth Anderson,2024-10-27,02:42 PM,8695
+8178,Fahad Javed,Back Pain,Dr. Patricia Davis,2024-10-21,07:48 PM,4371
+3479,Usman Dar,Diabetes,Dr. Elizabeth Anderson,2024-11-05,07:48 AM,6996
+5142,Farah Zaidi,Migraine,Dr. Elizabeth Anderson,2024-10-26,06:43 AM,1495
+2827,Ali Khan,Flu,Dr. Charles White,2024-11-10,12:46 PM,6285
+6574,Farah Zaidi,Flu,Dr. Patricia Davis,2024-10-24,03:34 PM,6908
+8234,Ali Khan,Skin Infection,Dr. Linda Garcia,2024-11-01,02:36 AM,9869
+6851,Usman Dar,Migraine,Dr. John Smith,2024-10-23,01:43 PM,9699
+3594,Zainab Aslam,Diabetes,Dr. David Thompson,2024-10-23,02:44 AM,6143
+6482,Kamran Anwar,Diabetes,Dr. Linda Garcia,2024-10-25,12:50 AM,9486
+7712,Fahad Javed,Migraine,Dr. Linda Garcia,2024-11-16,01:41 PM,4478
+5730,Kamran Anwar,Back Pain,Dr. James Brown,2024-10-21,03:10 PM,5442
+1224,Hassan Ahmed,Allergies,Dr. Robert Wilson,2024-11-14,01:01 PM,1737
+1659,Hina Farooq,Arthritis,Dr. Charles White,2024-10-18,03:04 AM,4960
+2405,Ali Khan,Asthma,Dr. Robert Wilson,2024-10-19,02:13 PM,7232
